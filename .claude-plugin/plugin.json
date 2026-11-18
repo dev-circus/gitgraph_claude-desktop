@@ -1,0 +1,8 @@
+{
+  "name": "git-graph",
+  "version": "0.1.0",
+  "description": "Pane with the commit graph of the session's repo: lanes, HEAD, branches, tags",
+  "author": { "name": "Patrick B. Stang" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
