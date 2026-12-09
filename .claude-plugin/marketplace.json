@@ -1,0 +1,17 @@
+{
+  "name": "dev-circus",
+  "owner": {
+    "name": "Patrick B. Stang",
+    "url": "https://github.com/dev-circus"
+  },
+  "description": "Claude Code mods by >devcircus_",
+  "plugins": [
+    {
+      "name": "git-graph",
+      "source": "./",
+      "description": "Pane with the commit graph of the session's repo: lanes, HEAD, branches, tags",
+      "category": "development",
+      "keywords": ["git", "commit-graph", "branches", "pane", "mod"]
+    }
+  ]
+}
